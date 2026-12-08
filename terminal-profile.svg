@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="520" viewBox="0 0 1040 520" role="img" aria-labelledby="title desc">
+  <title id="title">The Eagle - Terminal Profile</title>
+  <desc id="desc">GitHub dark terminal profile.</desc>
+
+  <rect width="1040" height="520" fill="#0d1117" rx="8"/>
+
+  <g font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" xml:space="preserve">
+
+    <text x="135" y="34" fill="#38BDF8">┌────────────────────────────────────────────────────────────────[ <tspan fill="#2EE66B">eagle@sky</tspan> ]─┐</text>
+
+    <!-- Title section -->
+    <g fill="#38BDF8">
+      <text x="135" y="58">│</text>
+      <text x="895" y="58">│</text>
+
+      <text x="135" y="82">│</text>
+      <text x="515" y="82" text-anchor="middle">Embedded Systems &amp; Firmware Developer</text>
+      <text x="895" y="82">│</text>
+
+      <text x="135" y="106">│</text>
+      <text x="895" y="106">│</text>
+    </g>
+
+    <g fill="#38BDF8">
+      <text x="135" y="130">├─ <tspan fill="#2EE66B">Focus</tspan> ──────────────────────────────────────────────────────────────────────┤</text>
+      <text x="135" y="154">│  <tspan fill="#2EE66B">• Real-time systems</tspan>                                                         │</text>
+      <text x="135" y="178">│  <tspan fill="#2EE66B">• Bare-metal STM32 firmware</tspan>                                                 │</text>
+      <text x="135" y="202">│  <tspan fill="#2EE66B">• ESP32 firmware</tspan>                                                            │</text>
+      <text x="135" y="226">│  <tspan fill="#2EE66B">• nRF wireless communication</tspan>                                                │</text>
+      <text x="135" y="250">│                                                                              │</text>
+    </g>
+
+    <g fill="#38BDF8">
+      <text x="135" y="274">├─ <tspan fill="#40F8FF">Toolchain</tspan> ──────────────────────────────────────────────────────────────────┤</text>
+      <text x="135" y="298">│  <tspan fill="#40F8FF">Languages    →  C, C++, Python, Bash, C#</tspan>                                    │</text>
+      <text x="135" y="322">│  <tspan fill="#40F8FF">Platforms    →  STM32 (CMSIS / HAL / LL), ESP32 (ESP-IDF)</tspan>                   │</text>
+      <text x="135" y="346">│  <tspan fill="#40F8FF">RTOS         →  FreeRTOS</tspan>                                                    │</text>
+      <text x="135" y="370">│  <tspan fill="#40F8FF">Protocols    →  UART, I²C, SPI, MQTT, TCP/IP, Wi-Fi, mDNS</tspan>                   │</text>
+      <text x="135" y="394">│  <tspan fill="#40F8FF">Peripherals  →  GPIO, ADC, DMA, PWM, Timers, Interrupts</tspan>                     │</text>
+      <text x="135" y="418">│  <tspan fill="#40F8FF">Debugging    →  GDB, ST-Link V2, Logic Analyzer, DWT</tspan>                        │</text>
+      <text x="135" y="442">│  <tspan fill="#40F8FF">Build Tools  →  GCC, CMake, GNU Make, Ninja</tspan>                                 │</text>
+      <text x="135" y="466">│  <tspan fill="#40F8FF">Environment  →  Arch Linux, Git, SSH, Neovim, Clangd</tspan>                        │</text>
+    </g>
+
+    <text x="135" y="490" fill="#38BDF8">└────────────────<tspan fill="#FFD700" font-weight="bold">[ SIMPLICITY IS THE ULTIMATE SOPHISTICATION ]</tspan>─────────────────┘</text>
+
+  </g>
+</svg>
+
